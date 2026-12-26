@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A cozy blog sharing stories, ideas, and inspiration.">
+  <title>Willow & Words — A Personal Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Willow & Words home">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-name">Willow <span class="amp">&</span> Words</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#posts" class="nav-link">Articles</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#newsletter" class="nav-link nav-cta">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero / Featured Post -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A personal blog</p>
+          <h1 class="hero-title">Stories for the <span class="italic">curious</span> mind.</h1>
+          <p class="hero-lead">
+            Thoughts on slow living, creativity, and the little moments that make everyday life meaningful.
+            Pull up a chair and stay a while.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#posts">Read the latest</a>
+            <a class="btn btn-ghost" href="#about">About me</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">24</span>
+              <span class="stat-label">Articles</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3k+</span>
+              <span class="stat-label">Readers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">Weekly</span>
+              <span class="stat-label">New posts</span>
+            </div>
+          </div>
+        </div>
+
+        <article class="featured-card" aria-label="Featured post">
+          <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1474932430478-367dbb6832c1?q=80&w=1200&auto=format&fit=crop" alt="A cozy desk with a notebook, coffee, and morning light" loading="eager">
+            <span class="badge">Featured</span>
+          </div>
+          <div class="featured-body">
+            <div class="post-meta">
+              <span class="tag">Lifestyle</span>
+              <span class="meta-dot" aria-hidden="true"></span>
+              <time datetime="2026-04-12">Apr 12, 2026</time>
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span>6 min read</span>
+            </div>
+            <h2 class="featured-title">
+              <a href="#" class="post-link" data-post="featured">The Art of Slow Mornings</a>
+            </h2>
+            <p class="featured-excerpt">
+              How a quieter start to the day can change the way you think, create, and connect with the world around you.
+            </p>
+            <a class="read-more" href="#" data-post="featured">
+              Read article
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Posts Section -->
+    <section class="posts-section" id="posts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">From the journal</p>
+            <h2 class="section-title">Latest articles</h2>
+          </div>
+          <div class="filters" aria-label="Filter posts by category">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+            <button class="filter-btn" data-filter="creativity">Creativity</button>
+            <button class="filter-btn" data-filter="travel">Travel</button>
+            <button class="filter-btn" data-filter="wellness">Wellness</button>
+          </div>
+        </div>
+
+        <div class="posts-grid" id="postsGrid">
+          <!-- Post 1 -->
+          <article class="post-card" data-category="creativity">
+            <a class="post-card-image" href="#" data-post="1" aria-label="Read Finding Your Creative Rhythm">
+              <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=900&auto=format&fit=crop" alt="An open journal and pen on a wooden table" loading="lazy">
+            </a>
+            <div class="post-card-body">
+              <div class="post-meta">
+                <span class="tag">Creativity</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <time datetime="2026-04-08">Apr 8, 2026</time>
+              </div>
+              <h3 class="post-card-title"><a href="#" class="post-link" data-post="1">Finding Your Creative Rhythm</a></h3>
+              <p class="post-card-excerpt">Creativity isn't about waiting for inspiration. It's about building a gentle routine that invites it in.</p>
+              <div class="post-card-footer">
+                <span class="read-time">5 min read</span>
+                <button class="bookmark-btn" aria-label="Bookmark this post" aria-pressed="false" title="Bookmark">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="post-card" data-category="travel">
+            <a class="post-card-image" href="#" data-post="2" aria-label="Read A Weekend in the Mountains">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=900&auto=format&fit=crop" alt="Mountain peaks under a soft sky" loading="lazy">
+            </a>
+            <div class="post-card-body">
+              <div class="post-meta">
+                <span class="tag">Travel</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <time datetime="2026-04-02">Apr 2, 2026</time>
+              </div>
+              <h3 class="post-card-title"><a href="#" class="post-link" data-post="2">A Weekend in the Mountains</a></h3>
+              <p class="post-card-excerpt">Sometimes the best reset is a few days away from the noise, surrounded by pine trees and open sky.</p>
+              <div class="post-card-footer">
+                <span class="read-time">7 min read</span>
+                <button class="bookmark-btn" aria-label="Bookmark this post" aria-pressed="false" title="Bookmark">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="post-card" data-category="wellness">
+            <a class="post-card-image" href="#" data-post="3" aria-label="Read The Small Habit That Changed My Days">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=900&auto=format&fit=crop" alt="Person practicing yoga at sunrise" loading="lazy">
+            </a>
+            <div class="post-card-body">
+              <div class="post-meta">
+                <span class="tag">Wellness</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <time datetime="2026-03-28">Mar 28, 2026</time>
+              </div>
+              <h3 class="post-card-title"><a href="#" class="post-link" data-post="3">The Small Habit That Changed My Days</a></h3>
+              <p class="post-card-excerpt">A ten-minute daily walk turned out to be less about exercise and more about making space to breathe.</p>
+              <div class="post-card-footer">
+                <span class="read-time">4 min read</span>
+                <button class="bookmark-btn" aria-label="Bookmark this post" aria-pressed="false" title="Bookmark">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Post 4 -->
+          <article class="post-card" data-category="lifestyle">
+            <a class="post-card-image" href="#" data-post="4" aria-label="Read On Keeping a Home That Feels Like You">
+              <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?q=80&w=900&auto=format&fit=crop" alt="A bright, cozy living room with plants" loading="lazy">
+            </a>
+            <div class="post-card-body">
+              <div class="post-meta">
+                <span class="tag">Lifestyle</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <time datetime="2026-03-20">Mar 20, 2026</time>
+              </div>
+              <h3 class="post-card-title"><a href="#" class="post-link" data-post="4">On Keeping a Home That Feels Like You</a></h3>
+              <p class="post-card-excerpt">Your space doesn't have to be perfect. It just has to hold the things and feelings that matter most.</p>
+              <div class="post-card-footer">
+                <span class="read-time">6 min read</span>
+                <button class="bookmark-btn" aria-label="Bookmark this post" aria-pressed="false" title="Bookmark">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Post 5 -->
+          <article class="post-card" data-category="creativity">
+            <a class="post-card-image" href="#" data-post="5" aria-label="Read Why I Started Writing by Hand Again">
+              <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=900&auto=format&fit=crop" alt="Handwritten notes in a notebook" loading="lazy">
+            </a>
+            <div class="post-card-body">
+              <div class="post-meta">
+                <span class="tag">Creativity</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <time datetime="2026-03-14">Mar 14, 2026</time>
+              </div>
+              <h3 class="post-card-title"><a href="#" class="post-link" data-post="5">Why I Started Writing by Hand Again</a></h3>
+              <p class="post-card-excerpt">In a world of keyboards and screens, pen and paper brought back a kind of focus I didn't know I'd lost.</p>
+              <div class="post-card-footer">
+                <span class="read-time">5 min read</span>
+                <button class="bookmark-btn" aria-label="Bookmark this post" aria-pressed="false" title="Bookmark">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Post 6 -->
+          <article class="post-card" data-category="travel">
+            <a class="post-card-image" href="#" data-post="6" aria-label="Read The Joy of Getting Lost in a New City">
+              <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=900&auto=format&fit=crop" alt="City skyline and streets from above" loading="lazy">
+            </a>
+            <div class="post-card-body">
+              <div class="post-meta">
+                <span class="tag">Travel</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <time datetime="2026-03-06">Mar 6, 2026</time>
+              </div>
+              <h3 class="post-card-title"><a href="#" class="post-link" data-post="6">The Joy of Getting Lost in a New City</a></h3>
+              <p class="post-card-excerpt">The best travel memories often come from the unplanned turns, not the itinerary.</p>
+              <div class="post-card-footer">
+                <span class="read-time">8 min read</span>
+                <button class="bookmark-btn" aria-label="Bookmark this post" aria-pressed="false" title="Bookmark">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="no-results" id="noResults" hidden>No posts in this category yet. Check back soon!</p>
+      </div>
+    </section>
+
+    <!-- About + Newsletter -->
+    <section class="about-newsletter" id="about">
+      <div class="container about-grid">
+        <div class="about-card">
+          <div class="about-photo-wrap">
+            <img class="about-photo" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800&auto=format&fit=crop" alt="A warm, minimal workspace with flowers" loading="lazy">
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">About the author</p>
+            <h2 class="section-title">Hi, I'm Willow.</h2>
+            <p>
+              I'm a writer and curious human who believes the small things deserve big attention.
+              This blog is my little corner of the internet for stories about slow living, creativity,
+              travel, and finding beauty in the everyday.
+            </p>
+            <p>
+              When I'm not writing, you'll probably find me with a cup of tea, a good book, or
+              planning my next walk somewhere green.
+            </p>
+            <div class="signature" aria-hidden="true">Willow</div>
+          </div>
+        </div>
+
+        <div class="newsletter-card" id="newsletter">
+          <p class="eyebrow">Stay in the loop</p>
+          <h2 class="section-title">Get new stories in your inbox.</h2>
+          <p class="newsletter-text">
+            A friendly note whenever a new article goes live. No spam, no noise &mdash; just good reads.
+          </p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label class="sr-only" for="emailInput">Email address</label>
+            <div class="input-row">
+              <input type="email" id="emailInput" class="email-input" placeholder="you@example.com" autocomplete="email" required>
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <p class="form-note" id="formNote">Free forever. Unsubscribe anytime.</p>
+          </form>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-name">Willow <span class="amp">&</span> Words</div>
+        <p class="footer-tagline">Small stories, thoughtfully told.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#posts">Articles</a>
+        <a href="#about">About</a>
+        <a href="#newsletter">Subscribe</a>
+      </div>
+      <div class="footer-social">
+        <a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
+        </a>
+        <a class="social-link" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a class="social-link" href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 3 5.73 3 9.93c0 2.34 1.25 4.45 3.93 5.23.44.18.83 0 .96-.48l.33-1.28c.1-.4.06-.54-.23-.89-.77-.91-1.26-2.09-1.26-3.76 0-4.84 3.62-9.18 9.43-9.18 5.14 0 7.97 3.14 7.97 7.34 0 5.52-2.44 10.18-6.07 10.18-2 0-3.5-1.66-3.02-3.69.57-2.42 1.68-5.04 1.68-6.79 0-1.57-.84-2.87-2.58-2.87-2.05 0-3.69 2.12-3.69 4.96 0 1.81.61 3.03.61 3.03l-2.47 10.45c-.73 3.1-.11 6.9-.06 7.28.03.23.32.28.45.11.19-.25 2.62-3.25 3.45-6.25.23-.85 1.35-5.27 1.35-5.27.67 1.27 2.62 2.39 4.69 2.39 6.17 0 10.36-5.63 10.36-13.16C23.5 6.87 18.69 2 12.04 2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Willow &amp; Words. Made with care.</p>
+    </div>
+  </footer>
+
+  <!-- Post Modal -->
+  <div class="modal" id="postModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" aria-label="Close article">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-content" id="modalContent">
+        <p class="eyebrow" id="modalMeta"></p>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <img class="modal-image" id="modalImage" src="" alt="">
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
